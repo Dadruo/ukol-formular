@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulář - Úkol 1</title>
+</head>
+<body>
+
+    <h1>Registrační formulář</h1>
+
+    <form action="zpracovani.php" method="POST">
+        
+        <!-- 1. typ inputu: text -->
+        <label for="jmeno">Jméno:</label><br>
+        <input type="text" id="jmeno" name="jmeno" required><br><br>
+
+        <!-- 2. typ inputu: email -->
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <!-- 3. typ inputu: password -->
+        <label for="heslo">Heslo:</label><br>
+        <input type="password" id="heslo" name="heslo" required><br><br>
+
+        <!-- 4. typ inputu: number -->
+        <label for="vek">Věk:</label><br>
+        <input type="number" id="vek" name="vek" min="1" max="120"><br><br>
+
+        <!-- Checkbox pro souhlas -->
+        <input type="checkbox" id="souhlas" name="souhlas" required>
+        <label for="souhlas">Souhlasím se zpracováním osobních údajů</label><br><br>
+
+        <!-- Odesílací tlačítko -->
+        <input type="submit" value="Odeslat formulář">
+
+    </form>
+
+</body>
+</html>
